@@ -1,0 +1,6 @@
+{
+  "name": "Digital Skill Passport",
+  "description": "An offline-first, file-based Digital Skill Passport prototype that allows students to register, generate secure QR codes, upload certificates, and get certified credentials verified by college administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
